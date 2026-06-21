@@ -1,0 +1,6 @@
+{
+  "name": "KASIR AI",
+  "description": "Kasir Cerdas untuk Warung Modern",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
